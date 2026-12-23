@@ -5,7 +5,7 @@ class Demo {
         } catch (Exception e) {
         }
         if (role == "OWNER") save();
-        if (role == "ADMIN") save();
+        if ("ADMIN".equals(role)) save();
         if (role == "ADMIN") save();
     }
 
